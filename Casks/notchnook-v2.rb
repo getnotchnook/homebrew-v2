@@ -1,6 +1,6 @@
 cask "notchnook-v2" do
-  version "3.0,2089"
-  sha256 "6d8fa6dc5eb04277fd2ec6053de50ff392557e52976aed7ccd8b1aefe3a01cf7"
+  version "3.0.1,2090"
+  sha256 "74eca2f8e17a1d7728cbd609ced6058f706ca1eeab8da1791a3f77237eb45aaa"
 
   on_sonoma do
     if MacOS.full_version < MacOSVersion.new("14.6")
